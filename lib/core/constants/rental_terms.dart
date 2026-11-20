@@ -1,0 +1,1 @@
+const billingCycleDays = 30;
